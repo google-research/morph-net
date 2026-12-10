@@ -12,6 +12,7 @@ py_library(
     name = "gamma_l1_regularizer",
     srcs = ["gamma_l1_regularizer.py"],
     strict_deps = False,
+    type_checking = False,
     deps = [
         "//third_party/py/morph_net/framework:generic_regularizers",
         "//third_party/py/morph_net/framework:tpu_util",
@@ -23,6 +24,7 @@ py_library(
     name = "group_lasso_regularizer",
     srcs = ["group_lasso_regularizer.py"],
     strict_deps = False,
+    type_checking = False,
     deps = [
         "//third_party/py/morph_net/framework:generic_regularizers",
         "//third_party/py/morph_net/framework:tpu_util",
@@ -34,6 +36,7 @@ py_test(
     name = "group_lasso_regularizer_test",
     srcs = ["group_lasso_regularizer_test.py"],
     strict_deps = False,
+    type_checking = False,
     deps = [
         ":group_lasso_regularizer",
         "//learning/brain/public:disable_tf2",  # build_cleaner: keep; go/disable_tf2
@@ -49,6 +52,7 @@ py_library(
     name = "prob_gating_regularizer",
     srcs = ["prob_gating_regularizer.py"],
     strict_deps = False,
+    type_checking = False,
     deps = [
         "//third_party/py/morph_net/framework:generic_regularizers",
         "//third_party/py/morph_net/framework:tpu_util",

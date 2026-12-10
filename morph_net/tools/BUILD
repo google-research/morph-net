@@ -24,6 +24,7 @@ py_test(
     name = "structure_exporter_test",
     srcs = ["structure_exporter_test.py"],
     strict_deps = False,
+    type_checking = False,
     deps = [
         ":structure_exporter",
         "//learning/brain/public:disable_tf2",  # build_cleaner: keep; go/disable_tf2
@@ -42,6 +43,7 @@ py_library(
         "configurable_ops.py",
     ],
     strict_deps = False,
+    type_checking = False,
     deps = [
         ":structure_exporter",
         "//third_party/py/tensorflow",
@@ -59,6 +61,7 @@ py_test(
     ],
     strict_deps = False,
     tags = ["notap"],
+    type_checking = False,
     deps = [
         ":configurable_ops",
         ":test_module",
@@ -77,5 +80,6 @@ py_library(
     name = "test_module",
     srcs = ["test_module.py"],
     strict_deps = False,
+    type_checking = False,
     deps = ["//third_party/py/tensorflow"],
 )

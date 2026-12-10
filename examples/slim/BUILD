@@ -17,6 +17,7 @@ py_library(
     name = "dataset_utils",
     srcs = ["datasets/dataset_utils.py"],
     strict_deps = False,
+    type_checking = False,
     deps = [
         "//third_party/py/six",
         # "//tensorflow",
@@ -41,6 +42,7 @@ py_binary(
     name = "build_imagenet_data",
     srcs = ["datasets/build_imagenet_data.py"],
     strict_deps = False,
+    type_checking = False,
     deps = [
         # "//numpy",
         # "//tensorflow",
@@ -51,6 +53,7 @@ py_library(
     name = "download_and_convert_cifar10",
     srcs = ["datasets/download_and_convert_cifar10.py"],
     strict_deps = False,
+    type_checking = False,
     deps = [
         ":dataset_utils",
         # "//numpy",
@@ -62,6 +65,7 @@ py_library(
     name = "download_and_convert_flowers",
     srcs = ["datasets/download_and_convert_flowers.py"],
     strict_deps = False,
+    type_checking = False,
     deps = [
         ":dataset_utils",
         # "//tensorflow",
@@ -72,6 +76,7 @@ py_library(
     name = "download_and_convert_mnist",
     srcs = ["datasets/download_and_convert_mnist.py"],
     strict_deps = False,
+    type_checking = False,
     deps = [
         ":dataset_utils",
         # "//numpy",
@@ -83,6 +88,7 @@ py_binary(
     name = "download_and_convert_data",
     srcs = ["download_and_convert_data.py"],
     strict_deps = False,
+    type_checking = False,
     deps = [
         ":download_and_convert_cifar10",
         ":download_and_convert_flowers",
@@ -100,6 +106,7 @@ py_binary(
     name = "build_visualwakewords_data",
     srcs = ["datasets/build_visualwakewords_data.py"],
     strict_deps = False,
+    type_checking = False,
     deps = [
         ":build_visualwakewords_data_lib",
         # "//tensorflow",
@@ -110,6 +117,7 @@ py_library(
     name = "build_visualwakewords_data_lib",
     srcs = ["datasets/build_visualwakewords_data_lib.py"],
     strict_deps = False,
+    type_checking = False,
     deps = [
         ":dataset_utils",
         "//third_party/py/PIL:pil",
@@ -121,6 +129,7 @@ py_library(
     name = "cifar10",
     srcs = ["datasets/cifar10.py"],
     strict_deps = False,
+    type_checking = False,
     deps = [
         ":dataset_utils",
         # "//tensorflow",
@@ -131,6 +140,7 @@ py_library(
     name = "flowers",
     srcs = ["datasets/flowers.py"],
     strict_deps = False,
+    type_checking = False,
     deps = [
         ":dataset_utils",
         # "//tensorflow",
@@ -141,6 +151,7 @@ py_library(
     name = "imagenet",
     srcs = ["datasets/imagenet.py"],
     strict_deps = False,
+    type_checking = False,
     deps = [
         ":dataset_utils",
         # "//tensorflow",
@@ -151,6 +162,7 @@ py_library(
     name = "mnist",
     srcs = ["datasets/mnist.py"],
     strict_deps = False,
+    type_checking = False,
     deps = [
         ":dataset_utils",
         # "//tensorflow",
@@ -161,6 +173,7 @@ py_library(
     name = "visualwakewords",
     srcs = ["datasets/visualwakewords.py"],
     strict_deps = False,
+    type_checking = False,
     deps = [
         ":dataset_utils",
         # "//tensorflow",
@@ -171,6 +184,7 @@ py_library(
     name = "dataset_factory",
     srcs = ["datasets/dataset_factory.py"],
     strict_deps = False,
+    type_checking = False,
     deps = [
         ":cifar10",
         ":flowers",
@@ -184,6 +198,7 @@ py_library(
     name = "model_deploy",
     srcs = ["deployment/model_deploy.py"],
     strict_deps = False,
+    type_checking = False,
     deps = [
         # "//tensorflow",
     ],
@@ -193,6 +208,7 @@ py_test(
     name = "model_deploy_test",
     srcs = ["deployment/model_deploy_test.py"],
     strict_deps = False,
+    type_checking = False,
     deps = [
         ":model_deploy",
         # "//numpy",
@@ -204,6 +220,7 @@ py_library(
     name = "cifarnet_preprocessing",
     srcs = ["preprocessing/cifarnet_preprocessing.py"],
     strict_deps = False,
+    type_checking = False,
     deps = [
         # "//tensorflow",
     ],
@@ -213,6 +230,7 @@ py_library(
     name = "inception_preprocessing",
     srcs = ["preprocessing/inception_preprocessing.py"],
     strict_deps = False,
+    type_checking = False,
     deps = [
         # "//tensorflow",
         # "//tensorflow/python:control_flow_ops",
@@ -223,6 +241,7 @@ py_library(
     name = "lenet_preprocessing",
     srcs = ["preprocessing/lenet_preprocessing.py"],
     strict_deps = False,
+    type_checking = False,
     deps = [
         # "//tensorflow",
     ],
@@ -232,6 +251,7 @@ py_library(
     name = "vgg_preprocessing",
     srcs = ["preprocessing/vgg_preprocessing.py"],
     strict_deps = False,
+    type_checking = False,
     deps = [
         # "//tensorflow",
     ],
@@ -241,6 +261,7 @@ py_library(
     name = "preprocessing_factory",
     srcs = ["preprocessing/preprocessing_factory.py"],
     strict_deps = False,
+    type_checking = False,
     deps = [
         ":cifarnet_preprocessing",
         ":inception_preprocessing",
@@ -255,6 +276,7 @@ py_library(
 py_library(
     name = "nets",
     strict_deps = False,
+    type_checking = False,
     deps = [
         ":alexnet",
         ":cifarnet",
@@ -278,6 +300,7 @@ py_library(
     name = "alexnet",
     srcs = ["nets/alexnet.py"],
     strict_deps = False,
+    type_checking = False,
     deps = [
         # "//tensorflow",
     ],
@@ -288,6 +311,7 @@ py_test(
     size = "medium",
     srcs = ["nets/alexnet_test.py"],
     strict_deps = False,
+    type_checking = False,
     deps = [
         ":alexnet",
         # "//tensorflow",
@@ -298,6 +322,7 @@ py_library(
     name = "cifarnet",
     srcs = ["nets/cifarnet.py"],
     strict_deps = False,
+    type_checking = False,
     deps = [
         # "//tensorflow",
     ],
@@ -307,6 +332,7 @@ py_library(
     name = "cyclegan",
     srcs = ["nets/cyclegan.py"],
     strict_deps = False,
+    type_checking = False,
     deps = [
         # "//numpy",
         # "//tensorflow",
@@ -318,6 +344,7 @@ py_test(
     srcs = ["nets/cyclegan_test.py"],
     shard_count = 3,
     strict_deps = False,
+    type_checking = False,
     deps = [
         ":cyclegan",
         # "//tensorflow",
@@ -328,6 +355,7 @@ py_library(
     name = "dcgan",
     srcs = ["nets/dcgan.py"],
     strict_deps = False,
+    type_checking = False,
     deps = [
         # "//tensorflow",
     ],
@@ -338,6 +366,7 @@ py_test(
     srcs = ["nets/dcgan_test.py"],
     shard_count = 3,
     strict_deps = False,
+    type_checking = False,
     deps = [
         ":dcgan",
         # "//tensorflow",
@@ -348,6 +377,7 @@ py_library(
     name = "i3d",
     srcs = ["nets/i3d.py"],
     strict_deps = False,
+    type_checking = False,
     deps = [
         ":i3d_utils",
         ":s3dg",
@@ -361,6 +391,7 @@ py_test(
     srcs = ["nets/i3d_test.py"],
     shard_count = 3,
     strict_deps = False,
+    type_checking = False,
     deps = [
         ":i3d",
         # "//tensorflow",
@@ -371,6 +402,7 @@ py_library(
     name = "i3d_utils",
     srcs = ["nets/i3d_utils.py"],
     strict_deps = False,
+    type_checking = False,
     deps = [
         # "//tensorflow",
     ],
@@ -380,6 +412,7 @@ py_library(
     name = "inception",
     srcs = ["nets/inception.py"],
     strict_deps = False,
+    type_checking = False,
     deps = [
         ":inception_resnet_v2",
         ":inception_v1",
@@ -393,6 +426,7 @@ py_library(
     name = "inception_utils",
     srcs = ["nets/inception_utils.py"],
     strict_deps = False,
+    type_checking = False,
     deps = [
         # "//tensorflow",
     ],
@@ -402,6 +436,7 @@ py_library(
     name = "inception_v1",
     srcs = ["nets/inception_v1.py"],
     strict_deps = False,
+    type_checking = False,
     deps = [
         ":inception_utils",
         # "//tensorflow",
@@ -412,6 +447,7 @@ py_library(
     name = "inception_v2",
     srcs = ["nets/inception_v2.py"],
     strict_deps = False,
+    type_checking = False,
     deps = [
         ":inception_utils",
         # "//tensorflow",
@@ -422,6 +458,7 @@ py_library(
     name = "inception_v3",
     srcs = ["nets/inception_v3.py"],
     strict_deps = False,
+    type_checking = False,
     deps = [
         ":inception_utils",
         # "//tensorflow",
@@ -432,6 +469,7 @@ py_library(
     name = "inception_v4",
     srcs = ["nets/inception_v4.py"],
     strict_deps = False,
+    type_checking = False,
     deps = [
         ":inception_utils",
         # "//tensorflow",
@@ -442,6 +480,7 @@ py_library(
     name = "inception_resnet_v2",
     srcs = ["nets/inception_resnet_v2.py"],
     strict_deps = False,
+    type_checking = False,
     deps = [
         # "//tensorflow",
     ],
@@ -453,6 +492,7 @@ py_test(
     srcs = ["nets/inception_v1_test.py"],
     shard_count = 3,
     strict_deps = False,
+    type_checking = False,
     deps = [
         ":inception",
         # "//numpy",
@@ -466,6 +506,7 @@ py_test(
     srcs = ["nets/inception_v2_test.py"],
     shard_count = 3,
     strict_deps = False,
+    type_checking = False,
     deps = [
         ":inception",
         # "//numpy",
@@ -479,6 +520,7 @@ py_test(
     srcs = ["nets/inception_v3_test.py"],
     shard_count = 3,
     strict_deps = False,
+    type_checking = False,
     deps = [
         ":inception",
         # "//numpy",
@@ -492,6 +534,7 @@ py_test(
     srcs = ["nets/inception_v4_test.py"],
     shard_count = 3,
     strict_deps = False,
+    type_checking = False,
     deps = [
         ":inception",
         # "//tensorflow",
@@ -504,6 +547,7 @@ py_test(
     srcs = ["nets/inception_resnet_v2_test.py"],
     shard_count = 3,
     strict_deps = False,
+    type_checking = False,
     deps = [
         ":inception",
         # "//tensorflow",
@@ -514,6 +558,7 @@ py_library(
     name = "lenet",
     srcs = ["nets/lenet.py"],
     strict_deps = False,
+    type_checking = False,
     deps = [
         # "//tensorflow",
     ],
@@ -523,6 +568,7 @@ py_library(
     name = "mobilenet_v1",
     srcs = ["nets/mobilenet_v1.py"],
     strict_deps = False,
+    type_checking = False,
     deps = [
         # "//tensorflow",
     ],
@@ -532,6 +578,7 @@ py_library(
     name = "mobilenet_v2",
     srcs = glob(["nets/mobilenet/*.py"]),
     strict_deps = False,
+    type_checking = False,
     deps = [
         # "//tensorflow",
     ],
@@ -541,6 +588,7 @@ py_test(
     name = "mobilenet_v2_test",
     srcs = ["nets/mobilenet/mobilenet_v2_test.py"],
     strict_deps = False,
+    type_checking = False,
     deps = [
         ":mobilenet",
         # "//tensorflow",
@@ -550,6 +598,7 @@ py_test(
 py_library(
     name = "mobilenet",
     strict_deps = False,
+    type_checking = False,
     deps = [
         ":mobilenet_v1",
         ":mobilenet_v2",
@@ -562,6 +611,7 @@ py_test(
     srcs = ["nets/mobilenet_v1_test.py"],
     shard_count = 3,
     strict_deps = False,
+    type_checking = False,
     deps = [
         ":mobilenet_v1",
         # "//numpy",
@@ -573,6 +623,7 @@ py_binary(
     name = "mobilenet_v1_train",
     srcs = ["nets/mobilenet_v1_train.py"],
     strict_deps = False,
+    type_checking = False,
     deps = [
         ":dataset_factory",
         ":mobilenet_v1",
@@ -585,6 +636,7 @@ py_binary(
     name = "mobilenet_v1_eval",
     srcs = ["nets/mobilenet_v1_eval.py"],
     strict_deps = False,
+    type_checking = False,
     deps = [
         ":dataset_factory",
         ":mobilenet_v1",
@@ -597,6 +649,7 @@ py_library(
     name = "nasnet_utils",
     srcs = ["nets/nasnet/nasnet_utils.py"],
     strict_deps = False,
+    type_checking = False,
     deps = [
         # "//tensorflow",
     ],
@@ -606,6 +659,7 @@ py_library(
     name = "nasnet",
     srcs = ["nets/nasnet/nasnet.py"],
     strict_deps = False,
+    type_checking = False,
     deps = [
         ":nasnet_utils",
         # "//tensorflow",
@@ -617,6 +671,7 @@ py_test(
     size = "medium",
     srcs = ["nets/nasnet/nasnet_utils_test.py"],
     strict_deps = False,
+    type_checking = False,
     deps = [
         ":nasnet_utils",
         # "//tensorflow",
@@ -629,6 +684,7 @@ py_test(
     srcs = ["nets/nasnet/nasnet_test.py"],
     shard_count = 10,
     strict_deps = False,
+    type_checking = False,
     deps = [
         ":nasnet",
         # "//tensorflow",
@@ -639,6 +695,7 @@ py_library(
     name = "pnasnet",
     srcs = ["nets/nasnet/pnasnet.py"],
     strict_deps = False,
+    type_checking = False,
     deps = [
         ":nasnet",
         ":nasnet_utils",
@@ -652,6 +709,7 @@ py_test(
     srcs = ["nets/nasnet/pnasnet_test.py"],
     shard_count = 4,
     strict_deps = False,
+    type_checking = False,
     deps = [
         ":pnasnet",
         # "//tensorflow",
@@ -662,6 +720,7 @@ py_library(
     name = "overfeat",
     srcs = ["nets/overfeat.py"],
     strict_deps = False,
+    type_checking = False,
     deps = [
         # "//tensorflow",
     ],
@@ -672,6 +731,7 @@ py_test(
     size = "medium",
     srcs = ["nets/overfeat_test.py"],
     strict_deps = False,
+    type_checking = False,
     deps = [
         ":overfeat",
         # "//tensorflow",
@@ -682,6 +742,7 @@ py_library(
     name = "pix2pix",
     srcs = ["nets/pix2pix.py"],
     strict_deps = False,
+    type_checking = False,
     deps = [
         # "//tensorflow",
     ],
@@ -691,6 +752,7 @@ py_test(
     name = "pix2pix_test",
     srcs = ["nets/pix2pix_test.py"],
     strict_deps = False,
+    type_checking = False,
     deps = [
         ":pix2pix",
         # "//tensorflow",
@@ -701,6 +763,7 @@ py_library(
     name = "resnet_utils",
     srcs = ["nets/resnet_utils.py"],
     strict_deps = False,
+    type_checking = False,
     deps = [
         # "//tensorflow",
     ],
@@ -710,6 +773,7 @@ py_library(
     name = "resnet_v1",
     srcs = ["nets/resnet_v1.py"],
     strict_deps = False,
+    type_checking = False,
     deps = [
         ":resnet_utils",
         # "//tensorflow",
@@ -722,6 +786,7 @@ py_test(
     srcs = ["nets/resnet_v1_test.py"],
     shard_count = 2,
     strict_deps = False,
+    type_checking = False,
     deps = [
         ":resnet_utils",
         ":resnet_v1",
@@ -735,6 +800,7 @@ py_library(
     name = "resnet_v2",
     srcs = ["nets/resnet_v2.py"],
     strict_deps = False,
+    type_checking = False,
     deps = [
         ":resnet_utils",
         # "//tensorflow",
@@ -747,6 +813,7 @@ py_test(
     srcs = ["nets/resnet_v2_test.py"],
     shard_count = 2,
     strict_deps = False,
+    type_checking = False,
     deps = [
         ":resnet_utils",
         ":resnet_v2",
@@ -759,6 +826,7 @@ py_library(
     name = "s3dg",
     srcs = ["nets/s3dg.py"],
     strict_deps = False,
+    type_checking = False,
     deps = [
         ":i3d_utils",
         # "//tensorflow",
@@ -771,6 +839,7 @@ py_test(
     srcs = ["nets/s3dg_test.py"],
     shard_count = 3,
     strict_deps = False,
+    type_checking = False,
     deps = [
         ":s3dg",
         # "//tensorflow",
@@ -781,6 +850,7 @@ py_library(
     name = "vgg",
     srcs = ["nets/vgg.py"],
     strict_deps = False,
+    type_checking = False,
     deps = [
         # "//tensorflow",
     ],
@@ -791,6 +861,7 @@ py_test(
     size = "medium",
     srcs = ["nets/vgg_test.py"],
     strict_deps = False,
+    type_checking = False,
     deps = [
         ":vgg",
         # "//tensorflow",
@@ -801,6 +872,7 @@ py_library(
     name = "nets_factory",
     srcs = ["nets/nets_factory.py"],
     strict_deps = False,
+    type_checking = False,
     deps = [
         ":nets",
         # "//tensorflow",
@@ -813,6 +885,7 @@ py_test(
     srcs = ["nets/nets_factory_test.py"],
     shard_count = 3,
     strict_deps = False,
+    type_checking = False,
     deps = [
         ":nets_factory",
         # "//tensorflow",
@@ -823,6 +896,7 @@ py_library(
     name = "train_image_classifier_lib",
     srcs = ["train_image_classifier.py"],
     strict_deps = False,
+    type_checking = False,
     deps = [
         ":dataset_factory",
         ":model_deploy",
@@ -836,6 +910,7 @@ py_binary(
     name = "train_image_classifier",
     srcs = ["train_image_classifier.py"],
     strict_deps = False,
+    type_checking = False,
     # WARNING: not supported in bazel; will be commented out by copybara.
     # paropts = ["--compress"],
     deps = [
@@ -847,6 +922,7 @@ py_library(
     name = "eval_image_classifier_lib",
     srcs = ["eval_image_classifier.py"],
     strict_deps = False,
+    type_checking = False,
     deps = [
         ":dataset_factory",
         ":nets_factory",
@@ -859,6 +935,7 @@ py_binary(
     name = "eval_image_classifier",
     srcs = ["eval_image_classifier.py"],
     strict_deps = False,
+    type_checking = False,
     deps = [
         ":eval_image_classifier_lib",
     ],
@@ -868,6 +945,7 @@ py_binary(
     name = "export_inference_graph",
     srcs = ["export_inference_graph.py"],
     strict_deps = False,
+    type_checking = False,
     # WARNING: not supported in bazel; will be commented out by copybara.
     # paropts = ["--compress"],
     deps = [":export_inference_graph_lib"],
@@ -877,6 +955,7 @@ py_library(
     name = "export_inference_graph_lib",
     srcs = ["export_inference_graph.py"],
     strict_deps = False,
+    type_checking = False,
     deps = [
         ":dataset_factory",
         ":nets_factory",
@@ -893,6 +972,7 @@ py_test(
     tags = [
         "manual",
     ],
+    type_checking = False,
     deps = [
         ":export_inference_graph_lib",
         # "//tensorflow",

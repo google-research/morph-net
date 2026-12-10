@@ -12,6 +12,7 @@ py_library(
     testonly = 1,
     srcs = ["op_regularizer_stub.py"],
     strict_deps = False,
+    type_checking = False,
     deps = [
         "//third_party/py/morph_net/framework:generic_regularizers",
         "//third_party/py/tensorflow",
@@ -24,6 +25,7 @@ py_library(
     testonly = 1,
     srcs = ["grouping_concat_model_stub.py"],
     strict_deps = False,
+    type_checking = False,
     deps = [
         ":op_regularizer_stub",
         "//third_party/py/tensorflow",
@@ -36,6 +38,7 @@ py_library(
     testonly = 1,
     srcs = ["add_concat_model_stub.py"],
     strict_deps = False,
+    type_checking = False,
     deps = [
         ":op_regularizer_stub",
         "//third_party/py/tensorflow",
@@ -48,6 +51,7 @@ py_library(
     testonly = 1,
     srcs = ["ladder_model_stub.py"],
     strict_deps = False,
+    type_checking = False,
     deps = [
         ":op_regularizer_stub",
         "//third_party/py/tensorflow",
@@ -60,6 +64,7 @@ py_library(
     testonly = 1,
     srcs = ["dummy_decorator.py"],
     strict_deps = False,
+    type_checking = False,
     deps = [
         "//third_party/py/morph_net/framework:generic_regularizers",
     ],

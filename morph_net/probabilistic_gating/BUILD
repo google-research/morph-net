@@ -14,6 +14,7 @@ py_library(
     name = "activation_gating",
     srcs = ["activation_gating.py"],
     strict_deps = False,
+    type_checking = False,
     deps = [
         "//third_party/py/morph_net/framework:tpu_util",
         "//third_party/py/tensorflow",
@@ -27,6 +28,7 @@ py_test(
     name = "activation_gating_test",
     srcs = ["activation_gating_test.py"],
     strict_deps = False,
+    type_checking = False,
     deps = [
         ":activation_gating",
         "//learning/brain/public:disable_tf2",  # build_cleaner: keep; go/disable_tf2
